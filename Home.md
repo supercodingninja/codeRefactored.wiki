@@ -1,0 +1,3 @@
+Welcome to the codeRefactored wiki!
+
+Learn why it is vital to make a website accessible; and even better, how to make it accessible! There's no absolute way to code; so, when I say learn how to make a website more accessible, you're going to know a few things that you should be looking for, and what you, the Developer, or your client(s) should be incorporating in your/their website(s). I hope you enjoy the repository, below (I really had a lot of fun creating this project). Please feel free to fork and even collaborate with me on this awesome repository! Thank you for viewing! - Frederick Thomas, Super Coding Ninja™
